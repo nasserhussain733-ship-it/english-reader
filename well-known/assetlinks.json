@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nasserhussain733_ship_it.twa",
+        "sha256_cert_fingerprints": ["BE:AF:1E:C2:62:B6:99:82:C1:21:5D:84:CB:0F:E1:B0:0E:44:27:80:62:B0:11:A0:17:2E:90:EA:A3:32:BD:0B"]
+      }
+    }]
